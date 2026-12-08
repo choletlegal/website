@@ -1,11 +1,20 @@
 BEGIN:VCARD
 VERSION:3.0
+N:Cholet;Antonin;;Maître;
 FN:Antonin Cholet
-N:Cholet;Antonin;;;
-EMAIL;TYPE=INTERNET:antonin@cholet-avocat.fr
-TEL:00 33 7 67 25 00 39
-ADR:;;24 rue de la prefecture;BESANCON;;25000;
-ORG:Avocat
-URL:www.cholet-avocat.fr
-NOTE:Palais Toque 13
+TITLE:Avocat au Barreau de Besançon
+TEL;TYPE=CELL,WORK,VOICE:+33 7 67 25 00 39
+EMAIL;TYPE=INTERNET,WORK,PREF:antonin@cholet-avocat.fr
+ADR;TYPE=WORK:;;24 rue de la Préfecture;Besançon;;25000;France
+GEO:47.2341014;6.0233971
+URL;TYPE=WORK:https://www.cholet-avocat.fr/
+item1.URL:https://consultation.avocat.fr/avocat-besancon/antonin-cholet-405
+ 39.html
+item1.X-ABLabel:Prendre rendez-vous
+X-SOCIALPROFILE;TYPE=linkedin:https://www.linkedin.com/in/antonincholet
+X-SOCIALPROFILE;TYPE=wsocial:https://wsocial.eu/profile/antonincholet.wsoci
+ al.eu
+NOTE:Droit public et droit de l'urbanisme. Palais : toque 13. Clé PGP : ht
+ tps://www.cholet-avocat.fr/assets/contact/antonin-cholet.asc
+REV:20261208T000000Z
 END:VCARD
