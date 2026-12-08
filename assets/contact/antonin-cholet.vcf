@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Antonin Cholet
+N:Cholet;Antonin;;;
+EMAIL;TYPE=INTERNET:antonin@cholet-avocat.fr
+TEL:00 33 7 67 25 00 39
+ADR:;;24 rue de la prefecture;BESANCON;;25000;
+ORG:Avocat
+URL:www.cholet-avocat.fr
+NOTE:Palais Toque 13
+END:VCARD
