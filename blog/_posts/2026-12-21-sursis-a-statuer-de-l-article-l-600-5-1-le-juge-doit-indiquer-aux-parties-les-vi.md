@@ -1,0 +1,44 @@
+---
+layout: post
+title: "Sursis à statuer de l'article L. 600-5-1 : le juge doit indiquer aux parties les vices qu'il envisage de retenir avant de surseoir"
+seo_title: "L. 600-5-1 : indiquer les vices avant de surseoir à statuer"
+description: "Avant de surseoir à statuer sur le fondement de l'article L. 600-5-1 du code de l'urbanisme, le juge doit indiquer aux parties le ou les vices qu'il envisage de retenir et les inviter à s'exprimer sur leur caractère régularisable. À défaut, le jugement est rendu au terme d'une procédure irrégulière."
+categories: ["Droit de l'urbanisme"]
+# image: "/assets/images/blog/2026-12-21-sursis-a-statuer-de-l-article-l-600-5-1-le-juge-doit-indiquer-aux-parties-les-vi.jpg" # TODO: image 1200x630 à fournir
+tags: ["L. 600-5-1", "régularisation", "procédure contradictoire"]
+ce_numero: "506541"
+---
+
+Le juge qui entend surseoir à statuer pour permettre la régularisation d'une autorisation d'urbanisme doit, au préalable, indiquer aux parties le ou les vices qu'il envisage de retenir et les inviter à présenter leurs observations sur leur caractère régularisable et sur les modalités de régularisation. À défaut, la procédure est irrégulière et le jugement encourt l'annulation.
+
+**Conseil d'État, 16 décembre 2026, n° 506541**
+
+*Consulter [la décision sur Ariane Web](https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-12-16/506541) et [sur Légifrance](https://www.legifrance.gouv.fr/ceta/id/CETATEXT000055278636).*
+
+## Les faits
+
+Une société civile immobilière a déposé, le 27 décembre 2021, une demande de permis de construire portant sur un immeuble de vingt-trois logements assorti d'un parc de stationnement souterrain, dans la commune de Calvi (Haute-Corse). Le maire a délivré le permis sollicité par un arrêté du 28 juillet 2022.
+
+Un riverain et une société civile immobilière voisine ont formé des recours gracieux contre cet arrêté, restés sans réponse, puis ont saisi le tribunal administratif de Bastia de conclusions tendant à l'annulation pour excès de pouvoir du permis initial et de la décision implicite de rejet. Le maire a par ailleurs délivré deux permis de construire modificatifs, l'un du 3 août 2023 — portant sur la suppression d'un volume en rez-de-chaussée couvert d'une toiture-terrasse et sur la conservation de deux arbres initialement supprimés —, l'autre du 12 mars 2024, relatif à la réduction du volume des terrasses de la façade principale. Ces deux arrêtés modificatifs ont également été contestés.
+
+Par un jugement du 23 mai 2025, le tribunal administratif de Bastia, faisant application de l'article L. 600-5-1 du code de l'urbanisme, a sursis à statuer sur l'ensemble des demandes jusqu'à l'expiration d'un délai de cinq mois à compter de la notification de son jugement, afin de permettre la régularisation de trois vices : la méconnaissance des articles UB 3 et UB 11 du règlement du plan local d'urbanisme de la commune, et la circonstance qu'une participation illégale avait été mise à la charge de la société pétitionnaire.
+
+Les requérants de première instance se sont pourvus en cassation contre ce jugement avant dire droit. Ils soutenaient notamment que le tribunal avait commis une erreur de droit et entaché sa décision d'une irrégularité de procédure en statuant sur le fondement de l'article L. 600-5-1 sans avoir invité les parties à présenter leurs observations sur une éventuelle régularisation des vices affectant les arrêtés attaqués. Ils invoquaient également une insuffisance de motivation, le jugement ne précisant pas les motifs pour lesquels les moyens autres que ceux retenus devaient être écartés, ainsi qu'une dénaturation des pièces du dossier s'agissant de l'appréciation portée sur l'ampleur des modifications nécessaires. La société pétitionnaire, par la voie d'un pourvoi incident, demandait pour sa part l'annulation du jugement en tant qu'il avait jugé qu'une régularisation était nécessaire, contestant tant la qualification de participation prohibée au sens de l'article L. 332-6 du code de l'urbanisme que l'appréciation de la surface des places de stationnement.
+
+## La portée de la décision
+
+L'article L. 600-5-1 du code de l'urbanisme, reproduit par la décision, subordonne expressément le prononcé du sursis à statuer à une invitation faite aux parties de présenter leurs observations : le juge saisi de conclusions dirigées contre un permis de construire, de démolir ou d'aménager ou contre une décision de non-opposition à déclaration préalable qui estime, après avoir constaté que les autres moyens ne sont pas fondés, qu'un vice entraînant l'illégalité de l'acte est susceptible d'être régularisé, « sursoit à statuer, après avoir invité les parties à présenter leurs observations ».
+
+Le Conseil d'État précise la consistance exacte de cette obligation procédurale, qui ne se réduit pas à une invitation abstraite à s'exprimer sur l'éventualité d'une régularisation :
+
+> « *Lorsque le juge administratif met en œuvre les pouvoirs qu'il tient de l'article L. 600-5-1 du code de l'urbanisme, il est tenu, avant de surseoir à statuer, d'indiquer aux parties le ou les vices dont lui semble entachée l'autorisation d'urbanisme et de les inviter à présenter leurs observations, lesquelles peuvent porter sur le caractère régularisable de ces vices et sur les modalités de la régularisation, notamment le délai pour y parvenir.* »
+
+Deux enseignements se dégagent de ce considérant de principe. D'une part, **l'information préalable doit être circonstanciée : le juge doit identifier le ou les vices qu'il envisage de retenir**, et non se borner à annoncer qu'il pourrait faire usage de l'article L. 600-5-1. C'est à cette condition seulement que le débat contradictoire peut utilement porter sur le caractère régularisable du vice et sur les modalités concrètes de la régularisation. D'autre part, les observations des parties conditionnent la fixation du délai : il appartient au juge de déterminer celui-ci « en tenant compte des mesures à prendre pour régulariser le vice retenu et des éventuelles contraintes dont l'ont informé les parties ». La décision ajoute une précision procédurale utile : ce délai ne peut être utilement critiqué devant le juge de cassation qu'au stade de la contestation de la décision avant dire droit — autrement dit, il ne pourra plus l'être ultérieurement, lors de la contestation du jugement statuant après régularisation.
+
+Appliquant cette grille au litige, le Conseil d'État relève qu'il ressort des pièces de la procédure suivie devant le tribunal administratif que celui-ci n'a procédé à aucune communication mentionnant son intention de recourir à la régularisation, n'a pas indiqué aux parties les vices dont lui semblaient entachés les arrêtés municipaux, ni invité ces dernières à présenter leurs observations sur le caractère régularisable de ces vices et sur les modalités possibles de régularisation.
+
+Surtout — et c'est l'illustration la plus instructive de la décision —, la Haute juridiction écarte expressément l'argument tiré de ce que la société pétitionnaire avait elle-même conclu, à titre subsidiaire, à ce qu'une telle procédure soit engagée si le tribunal venait à relever un vice. **Des conclusions subsidiaires d'une partie tendant à la mise en œuvre de l'article L. 600-5-1 ne dispensent pas le juge de l'information préalable qui lui incombe.** La solution se comprend : l'obligation ne vise pas seulement à recueillir l'accord du bénéficiaire sur le principe d'une régularisation, mais à permettre à toutes les parties — y compris les requérants, qui peuvent contester le caractère régularisable du vice — de débattre de vices précisément identifiés. Une demande formulée en aveugle, avant toute identification des illégalités, ne saurait tenir lieu de ce débat.
+
+Le jugement ayant ainsi été rendu au terme d'une procédure irrégulière, il est annulé sans qu'il soit besoin de statuer sur le pourvoi incident ni d'examiner les autres moyens du pourvoi principal, et l'affaire est renvoyée au tribunal administratif de Bastia.
+
+En pratique, cette décision invite les juridictions du fond à formaliser systématiquement, par un courrier ou une mesure d'information versée au dossier, l'annonce des vices envisagés avant tout sursis à statuer — ce qui constitue également, pour les parties, un moyen de cassation d'autant plus efficace qu'il est d'ordre procédural et dispense le juge de cassation d'examiner le fond. Les pétitionnaires et les collectivités gagneront à vérifier, dès réception d'un jugement avant dire droit, que cette phase contradictoire a bien eu lieu, et à soulever le cas échéant devant le juge de cassation, au même stade, toute critique relative au délai imparti. Le cabinet accompagne porteurs de projets, voisins et communes dans le [contentieux de l'urbanisme](/domaines-intervention/contentieux-urbanisme/) comme dans la sécurisation des demandes de [permis de construire](/domaines-intervention/permis-construire/).
